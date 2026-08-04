@@ -1,0 +1,402 @@
+[
+  {
+    "id": "presentation_001",
+    "categorie": "presentation",
+    "nom": "Présentation générale",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/",
+    "contenu": "Le Royal Mansour Marrakech est un palace situé à quelques pas de la place Jemaa El Fna, conçu comme une médina dans la médina. Il ne propose pas de chambres classiques mais 53 riads privés indépendants sur trois niveaux, répartis sur un domaine de plusieurs hectares, reliés par des galeries souterraines qui permettent au personnel de travailler discrètement. L'établissement comprend plusieurs restaurants et bars, un spa de 2500 m², un jardin avec piscine, un club enfants, un service de conciergerie, et propose l'organisation d'événements et de mariages. Adresse : Rue Abou El Abbas Sebti, 40 000, Marrakech, Maroc. Téléphone général : +212 (0) 529 80 80 80."
+  },
+  {
+    "id": "hebergement_001",
+    "categorie": "hebergement",
+    "nom": "Riad Supérieur",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/riad-superieur/",
+    "contenu": "Le Riad Supérieur fait 140 m² sur 3 niveaux, avec patio, chambre, dressing, salle de bain et toit-terrasse. Il y en a 15 dans l'hôtel, adaptés à un séjour en solo ou en couple."
+  },
+  {
+    "id": "hebergement_002",
+    "categorie": "hebergement",
+    "nom": "Riad Premier",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/riad-premier/",
+    "contenu": "Le Riad Premier offre 175 m² sur 3 niveaux, une chambre et un espace pensé pour l'intimité. Il y en a 19 dans l'hôtel."
+  },
+  {
+    "id": "hebergement_003",
+    "categorie": "hebergement",
+    "nom": "Riad Privilège",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/riad-privilege/",
+    "contenu": "Le Riad Privilège fait 430 m² avec deux chambres, des salons, un bar privé et un service de majordome inclus. Il y en a 14 dans l'hôtel."
+  },
+  {
+    "id": "hebergement_004",
+    "categorie": "hebergement",
+    "nom": "Riad Prestige",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/riad-prestige/",
+    "contenu": "Le Riad Prestige s'étend sur environ 850 m² et comprend un hammam personnel, trois chambres, des salons marocains, un bar et une bibliothèque."
+  },
+  {
+    "id": "hebergement_005",
+    "categorie": "hebergement",
+    "nom": "Grand Riad",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/grand-riad/",
+    "contenu": "Le Grand Riad est la catégorie la plus exclusive, avec 1800 m², quatre chambres, une piscine privée et un hammam privé. C'est un lieu prisé de personnalités internationales, unique dans l'hôtel."
+  },
+  {
+    "id": "hebergement_006",
+    "categorie": "hebergement",
+    "nom": "Contact réservation hébergement",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/",
+    "contenu": "Pour toute réservation de riad, le service dédié est joignable au +212 (0) 529 80 80 69."
+  },
+  {
+    "id": "hebergement_007",
+    "categorie": "hebergement",
+    "nom": "Offres et formules de séjour",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/offres/",
+    "contenu": "Le Royal Mansour Marrakech propose plusieurs offres de séjour : 'Court séjour' (escapade de 2 nuits), 'Romance' (séjour romantique de 2 nuits ou plus), 'Escapade en famille' (séjour de 3 nuits ou plus dans un riad privé à deux chambres), 'Rêve prolongé' (remise pour un séjour de 3 nuits ou plus), et 'Une nuit de plus' (une nuit offerte pour une réservation de 3 ou 4 nuits)."
+  },
+  {
+    "id": "hebergement_008",
+    "categorie": "hebergement",
+    "nom": "Horaires check-in et check-out",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/riads/",
+    "contenu": "L'arrivée (check-in) au Royal Mansour Marrakech se fait à partir de 15h00, et le départ (check-out) doit avoir lieu avant 12h00. Un départ tardif ou une arrivée anticipée peuvent être demandés, sous réserve de disponibilité."
+  },
+  {
+    "id": "hebergement_009",
+    "categorie": "hebergement",
+    "nom": "Accessibilité PMR",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/",
+    "contenu": "Le Royal Mansour Marrakech est un établissement accessible aux personnes à mobilité réduite. Pour des besoins d'accessibilité spécifiques (largeur des portes, équipements adaptés selon le type de riad), il est recommandé de contacter directement l'hôtel avant la réservation afin de confirmer que le riad choisi convient."
+  },
+  {
+    "id": "hebergement_010",
+    "categorie": "hebergement",
+    "nom": "Tarifs et politique d'annulation",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/",
+    "contenu": "Les tarifs des riads varient selon la période, la durée du séjour et la catégorie choisie ; ils ne sont pas fixes et doivent être consultés au moment de la réservation. Les conditions d'annulation dépendent du tarif réservé (remboursable ou non) et sont communiquées lors de la réservation. Pour toute question sur les tarifs ou l'annulation, contacter directement le service réservation au +212 (0) 529 80 80 69."
+  },
+  {
+    "id": "restauration_001",
+    "categorie": "restauration",
+    "nom": "La Grande Table Marocaine",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/la-grande-table-marocaine/",
+    "contenu": "La Grande Table Marocaine est le restaurant gastronomique marocain du Royal Mansour Marrakech, souvent cité parmi les meilleurs restaurants de la ville. Il propose une cuisine traditionnelle marocaine revisitée avec une approche gastronomique contemporaine."
+  },
+  {
+    "id": "restauration_002",
+    "categorie": "restauration",
+    "nom": "Sesamo",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/sesamo/",
+    "contenu": "Sesamo est le restaurant italien du Royal Mansour Marrakech, né de la collaboration avec les frères multi-étoilés Alajmo, dans un décor inspiré des palais vénitiens. La carte propose une cuisine italienne simple et gourmande (antipasti, pâtes fraîches, pizzas napolitaines, plats de poisson et de viande), avec un menu à la carte et plusieurs menus dégustation. Ouvert du lundi au dimanche de 19h00 à 22h30."
+  },
+  {
+    "id": "restauration_003",
+    "categorie": "restauration",
+    "nom": "La Grande Brasserie",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/la-grande-brasserie/",
+    "contenu": "La Grande Brasserie est le restaurant du Royal Mansour Marrakech inspiré des grandes brasseries parisiennes, avec une carte signée Hélène Darroze. Il convient aussi bien aux déjeuners d'affaires qu'aux dîners romantiques ou aux retrouvailles en famille."
+  },
+  {
+    "id": "restauration_004",
+    "categorie": "restauration",
+    "nom": "Le Jardin (restaurant-bar)",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/restaurant-jardin/",
+    "contenu": "Le Jardin est le restaurant-bar en plein air du Royal Mansour Marrakech, situé au cœur de la végétation. Il propose une cuisine d'inspiration asiatique et méditerranéenne (spécialités du grill, tapas, sushis) le jour, et une ambiance lounge en soirée avec animation musicale au bar."
+  },
+  {
+    "id": "restauration_005",
+    "categorie": "restauration",
+    "nom": "L'heure du thé",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/lheure-du-the/",
+    "contenu": "L'heure du thé se déroule dans le cadre de La Grande Brasserie. Elle propose des goûters sucrés ou salés et des thés gourmands d'inspiration française, dans un art de recevoir ancré dans la culture marocaine."
+  },
+  {
+    "id": "restauration_006",
+    "categorie": "restauration",
+    "nom": "Les Tables privées",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/les-tables-privees/",
+    "contenu": "Le Royal Mansour Marrakech propose plusieurs tables privées sur réservation, avec un menu sur-mesure adapté aux envies des hôtes (cuisine méditerranéenne, asiatique, française ou marocaine) : La Table du Chef, The Nest (table perchée dans un arbre), La Table Champêtre et La Table des Artistes."
+  },
+  {
+    "id": "restauration_007",
+    "categorie": "restauration",
+    "nom": "Les Bars",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/bars/",
+    "contenu": "Les bars du Royal Mansour Marrakech proposent une ambiance intimiste, avec lumières tamisées et cheminée au bois de cèdre, dans un cadre qui met en valeur l'artisanat marocain."
+  },
+  {
+    "id": "restauration_008",
+    "categorie": "restauration",
+    "nom": "Vue d'ensemble restauration et contact",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/",
+    "contenu": "Le Royal Mansour Marrakech compte 4 restaurants signature (La Grande Table Marocaine, Sesamo, La Grande Brasserie, Le Jardin), un service de tables privées, un service de thé de l'après-midi (L'heure du thé), ainsi que plusieurs bars. Contact réservation restauration : +212 (0) 529 80 82 82, WhatsApp +212 (0) 630 00 44 33, email restauration@royalmansour.com."
+  },
+  {
+    "id": "restauration_009",
+    "categorie": "restauration",
+    "nom": "Code vestimentaire des restaurants",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/",
+    "contenu": "Un code vestimentaire chic décontracté est appliqué dans les restaurants du Royal Mansour Marrakech. Les casquettes, shorts et survêtements ne sont pas autorisés. Pour toute demande de réservation au-delà de 5 convives, il est nécessaire de vérifier la disponibilité en contactant directement le restaurant par téléphone au +212 (0) 529 80 82 82 ou par email à restauration@royalmansour.com."
+  },
+  {
+    "id": "restauration_010",
+    "categorie": "restauration",
+    "nom": "Chef de Sesamo",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/sesamo/",
+    "contenu": "Le restaurant Sesamo est confié au chef italien Massimiliano Alajmo, triplement étoilé au guide Michelin, en collaboration avec son frère Raffaele Alajmo. C'est la première collaboration hôtelière de la famille Alajmo."
+  },
+  {
+    "id": "restauration_011",
+    "categorie": "restauration",
+    "nom": "Chefs étoilés du Royal Mansour Marrakech",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/restauration/",
+    "contenu": "Deux chefs étoilés dirigent la restauration du Royal Mansour Marrakech. La cheffe française Hélène Darroze, six fois étoilée au guide Michelin, est à la tête de La Grande Table Marocaine et de La Grande Brasserie. Le chef italien Massimiliano Alajmo, triplement étoilé, dirige le restaurant Sesamo avec son frère Raffaele."
+  },
+  {
+    "id": "jardin_piscine_001",
+    "categorie": "jardin_piscine",
+    "nom": "Le Jardin et la piscine",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/jardin-piscine/",
+    "contenu": "Le Jardin du Royal Mansour Marrakech s'étend sur environ 2,5 hectares, œuvre du paysagiste espagnol Luis Vallejo dans la tradition arabo-andalouse. Il comprend un potager bio dont les légumes sont utilisés par les chefs de l'hôtel, un jardin bio-aromatique, et un atelier d'artiste sous serre vitrée où se déroulent les ateliers artistiques. La piscine mesure 30 mètres de long sur 20 mètres de large, entourée de 7 pavillons privatifs de 45 à 80 m². Horaires : LUN. au DIM. de 9h30 à 18h30. Téléphone : +212 (0) 529 80 82 82, WhatsApp +212 (0) 630 00 44 33."
+  },
+  {
+    "id": "jardin_piscine_002",
+    "categorie": "jardin_piscine",
+    "nom": "Accès piscine pour non-résidents",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/jardin-piscine/",
+    "contenu": "Le Jardin propose un accès à la piscine pour les hôtes non-résidents, avec transat, mocktail d'accueil et déjeuner inclus, du LUN. au DIM. de 9h30 à 18h30. Formule Day pass pour 1 personne : 2250 MAD. Formule petit pavillon pour 2 personnes : 5500 MAD. Formule grand pavillon pour 4 personnes : 10000 MAD."
+  },
+  {
+    "id": "spa_001",
+    "categorie": "spa",
+    "nom": "Présentation du spa",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/",
+    "contenu": "Le Spa du Royal Mansour Marrakech s'étend sur 2500 m². Il comprend une piscine chauffée, 10 salles de soins, 3 spa suites, et un espace cheveux et soins. Il est considéré comme l'une des meilleures destinations bien-être au monde."
+  },
+  {
+    "id": "spa_001b",
+    "categorie": "spa",
+    "nom": "Horaires et contact du spa",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/",
+    "contenu": "Horaires du spa : le Spa du Royal Mansour Marrakech est ouvert du LUN. au DIM. de 9h00 à 21h00. Contact et réservation : +212 (0) 529 80 82 00, WhatsApp +212 (0) 630 12 12 12."
+  },
+  {
+    "id": "spa_002",
+    "categorie": "spa",
+    "nom": "Hammam signature",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/hammam/",
+    "contenu": "Le hammam est le soin signature du Spa Royal Mansour Marrakech, une expérience immersive dans la tradition marocaine (vapeurs d'eau chaude, gommage, enveloppement, aspersions d'eau de fleurs)."
+  },
+  {
+    "id": "spa_003",
+    "categorie": "spa",
+    "nom": "Soins du corps et du visage",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/beaute-bien-etre/",
+    "contenu": "Le spa propose une gamme de soins du corps et du visage : massage, gommage, enveloppement, hydratation intense. Les soins esthétiques incluent aussi l'épilation, la beauté des mains et des pieds, les soins capillaires, la coiffure et le maquillage."
+  },
+  {
+    "id": "spa_004",
+    "categorie": "spa",
+    "nom": "Marques de soins partenaires",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/",
+    "contenu": "Le spa travaille avec plusieurs marques de soins : Intraceuticals (soins du visage hydratants, marque australienne), marocMaroc (soins corps et cheveux aux rites marocains ancestraux), Sisley (cosmétique de luxe française), Pedi:Mani:Cure Studio de Bastien Gonzalez (soin des mains et des pieds, exclusivité au Maroc), Leonor Greyl (soins capillaires haut de gamme français), Subtle Energies (méthodes ayurvédiques, marque australienne) et Dr Burgener Switzerland (soins anti-âge technologiques suisses)."
+  },
+  {
+    "id": "spa_005",
+    "categorie": "spa",
+    "nom": "Fitness et loisirs",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/fitness-loisirs/",
+    "contenu": "Le centre de fitness du spa permet de s'entraîner avec ou sans coach, et propose une piscine chauffée intérieure abritée sous une verrière de style orangerie."
+  },
+  {
+    "id": "spa_006",
+    "categorie": "spa",
+    "nom": "Programmes bien-être",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/programmes-bien-etre/",
+    "contenu": "Le spa propose des programmes wellness personnalisables sur plusieurs jours : Weight control (perte de poids), Rejuvenation (rajeunissement), Rebalance (rééquilibrage) et Immunity boost (renforcement de l'immunité)."
+  },
+  {
+    "id": "spa_007",
+    "categorie": "spa",
+    "nom": "Horaires de la salle de fitness",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/spa-bien-etre/fitness-loisirs/",
+    "contenu": "Le centre de fitness du Royal Mansour Marrakech est ouvert 24h/24, du lundi au dimanche. Il propose tapis de course, elliptique, vélos, machines de musculation et haltères, avec ou sans coach personnel."
+  },
+  {
+    "id": "activites_001",
+    "categorie": "activites",
+    "nom": "Ateliers de cuisine",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/ateliers-signature/ateliers-cuisine/",
+    "contenu": "L'atelier de cuisine dure 2h00 et coûte 2200 MAD par personne. Il initie à la cuisine marocaine et italienne dans les cuisines du Royal Mansour Marrakech, avec dégustation des plats préparés. Sur réservation, sans créneau horaire fixe publié — il est recommandé de vérifier la disponibilité directement."
+  },
+  {
+    "id": "activites_002",
+    "categorie": "activites",
+    "nom": "Ateliers de pâtisserie",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/ateliers-signature/ateliers-patisserie/",
+    "contenu": "L'atelier de pâtisserie dure 2h00 et coûte 2200 MAD par personne. Il permet de s'initier aux arts sucrés avec les chefs pâtissiers de l'hôtel. Sur réservation, contact +212 (0) 529 80 82 82."
+  },
+  {
+    "id": "activites_003",
+    "categorie": "activites",
+    "nom": "Ateliers de mixologie",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/ateliers-signature/ateliers-mixologie/",
+    "contenu": "L'atelier de mixologie dure 1h00 et coûte 1500 MAD par personne. Animé par le chef barman, il propose une initiation aux jus détox, cocktails vitaminés et infusions bien-être."
+  },
+  {
+    "id": "activites_004",
+    "categorie": "activites",
+    "nom": "Ateliers artistiques",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/ateliers-signature/ateliers-artistiques/",
+    "contenu": "L'atelier artistique dure 1h30 et coûte 2000 MAD par personne. Il propose des activités d'arts plastiques, peinture, modelage et expression créative, dans l'atelier d'artiste situé dans les jardins de l'hôtel."
+  },
+  {
+    "id": "activites_005",
+    "categorie": "activites",
+    "nom": "Contact ateliers signature",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/ateliers-signature/",
+    "contenu": "Pour réserver un atelier signature (cuisine, pâtisserie, mixologie ou artistique), contacter le +212 (0) 529 80 82 82 ou WhatsApp +212 (0) 630 00 44 33."
+  },
+  {
+    "id": "activites_006",
+    "categorie": "activites",
+    "nom": "Découverte de Marrakech avec la conciergerie",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/visiter-marrakech/",
+    "contenu": "Le service de conciergerie du Royal Mansour Marrakech organise des visites personnalisées de Marrakech avec guides privés : la place Jemaa El Fna, la médina, les monuments historiques, les jardins (Majorelle, Jardin Secret), les musées, ainsi que des expériences exclusives comme un vol en montgolfière ou une excursion dans les montagnes de l'Atlas."
+  },
+  {
+    "id": "evenements_001",
+    "categorie": "evenements",
+    "nom": "Réceptions privées",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/evenements/receptions-privees/",
+    "contenu": "Le Royal Mansour Marrakech organise des réceptions privées sur-mesure : banquet confidentiel, soirée de gala, anniversaire festif, brunch décontracté, dans les riads, jardins, salons ou restaurants de l'hôtel."
+  },
+  {
+    "id": "evenements_002",
+    "categorie": "evenements",
+    "nom": "Conférences et séminaires",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/evenements/conferences-seminaires/",
+    "contenu": "Des salons d'affaires situés au cœur des jardins du Royal Mansour accueillent les réunions professionnelles, conférences, séminaires et colloques d'entreprise, formels ou informels."
+  },
+  {
+    "id": "evenements_003",
+    "categorie": "evenements",
+    "nom": "Mariages",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/evenements/mariages/",
+    "contenu": "Le Royal Mansour Marrakech organise des mariages sur-mesure, avec cadre romantique et expérience culinaire dédiée."
+  },
+  {
+    "id": "evenements_004",
+    "categorie": "evenements",
+    "nom": "Contact événements",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/evenements/",
+    "contenu": "Pour organiser un événement (réception, séminaire ou mariage) au Royal Mansour Marrakech, contacter l'équipe événementielle au +212 (0) 529 80 80 86."
+  },
+  {
+    "id": "kids_001",
+    "categorie": "kids",
+    "nom": "Kids club - Le Jardin de Lila",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/enfants/",
+    "contenu": "Le club enfants du Royal Mansour Marrakech, 'Le Jardin de Lila', accueille les enfants de 4 à 10 ans du LUN. au DIM. de 9h30 à 17h30, près du jardin et de la piscine. Il propose des ateliers créatifs, une initiation à la langue arabe, des activités sportives, des chasses au trésor dans la médina de l'hôtel, et des jeux d'adresse et de construction. Contact : +212 (0) 529 80 82 22."
+  },
+  {
+    "id": "boutique_001",
+    "categorie": "boutique",
+    "nom": "Boutique gourmande",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/boutique/",
+    "contenu": "La boutique gourmande du Royal Mansour Marrakech propose des pâtisseries et confiseries faites maison à emporter (chebbakia, cake marbré, pâtisseries marocaines, miel, confiture d'orange, amlou). Commande à passer 24h à l'avance, retrait à La Grande Brasserie tous les jours de 12h à 17h. Contact : +212 (0) 630 00 44 33."
+  },
+  {
+    "id": "contact_001",
+    "categorie": "contact",
+    "nom": "Coordonnées de contact",
+    "langue": "fr",
+    "source_url": "https://www.royalmansour.com/marrakech/contact/",
+    "contenu": "Adresse : Rue Abou El Abbas Sebti, 40 000, Marrakech, Maroc. Téléphone général : +212 (0) 529 80 80 80. Réservation hébergement : +212 (0) 529 80 80 69. Restauration : +212 (0) 529 80 82 82 (WhatsApp +212 (0) 630 00 44 33, email restauration@royalmansour.com). Spa : +212 (0) 529 80 82 00 (WhatsApp +212 (0) 630 12 12 12). Kids club : +212 (0) 529 80 82 22. Événements : +212 (0) 529 80 80 86."
+  },
+ {
+  "id": "services_001",
+  "categorie": "services",
+  "nom": "Wi-Fi gratuit",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Le Royal Mansour Marrakech met gratuitement à disposition de ses clients un accès Wi-Fi gratuit dans l'ensemble de l'établissement."
+},
+{
+  "id": "services_002",
+  "categorie": "services",
+  "nom": "Parking gratuit",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Le Royal Mansour Marrakech dispose d'un parking gratuit sur place réservé à ses clients."
+},
+{
+  "id": "services_003",
+  "categorie": "services",
+  "nom": "Transfert aéroport",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Le Royal Mansour Marrakech propose un service de transfert gratuit depuis et vers l'aéroport pour les réservations effectuées directement auprès de l'hôtel."
+},
+{
+  "id": "services_004",
+  "categorie": "services",
+  "nom": "Petit-déjeuner inclus",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Le petit-déjeuner est inclus pour les réservations effectuées directement auprès du Royal Mansour Marrakech."
+},
+{
+  "id": "services_005",
+  "categorie": "services",
+  "nom": "Animaux de compagnie",
+  "langue": "fr",
+  "source_url": "",
+  "contenu": "Les animaux de compagnie sont acceptés sur demande. Des frais supplémentaires peuvent s'appliquer."
+}
+]
