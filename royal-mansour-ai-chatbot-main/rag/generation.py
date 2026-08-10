@@ -9,9 +9,14 @@ client = Groq(
 )
 
 
-def generer_reponse(question, documents):
-
+def generer_reponse(question: str, documents: list[str], conversation_context: str | None = None) -> str:
     contexte = "\n\n".join(documents)
+    conversation_section = ""
+    if conversation_context:
+        conversation_section = (
+            "CONTEXTE CONVERSATIONNEL :\n"
+            f"{conversation_context}\n\n"
+        )
 
     prompt = f"""
 Tu es le concierge virtuel officiel du Royal Mansour Marrakech.
@@ -31,7 +36,7 @@ Règles à respecter :
 - Ne mentionne jamais les mots "contexte", "documents", "base de données" ou "source".
 - Réponds directement au client comme si tu travaillais à la réception du Royal Mansour Marrakech.
 
-CONTEXTE :
+{conversation_section}CONTEXTE :
 
 {contexte}
 

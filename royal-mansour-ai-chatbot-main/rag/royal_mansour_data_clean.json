@@ -398,5 +398,61 @@
   "langue": "fr",
   "source_url": "",
   "contenu": "Les animaux de compagnie sont acceptés sur demande. Des frais supplémentaires peuvent s'appliquer."
+},
+{
+  "id": "services_006",
+  "categorie": "services",
+  "nom": "Service de conciergerie",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "La conciergerie du Royal Mansour Marrakech offre un service personnalisé 24h/24 pour organiser les restaurants, les excursions, les spectacles et les événements spéciaux."
+},
+{
+  "id": "politique_001",
+  "categorie": "politique",
+  "nom": "Politique de paiement et réservation",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "La réservation est confirmée après versement d'un acompte ou d'une carte de crédit garantie selon la politique du tarif choisi. Les cartes Visa, Mastercard et American Express sont acceptées. Toute modification ou annulation dépend du tarif réservé et doit être demandée directement auprès du service réservation."
+},
+{
+  "id": "politique_002",
+  "categorie": "politique",
+  "nom": "Politique enfants et famille",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Les enfants sont les bienvenus au Royal Mansour Marrakech. Le club enfants 'Le Jardin de Lila' accueille les enfants de 4 à 10 ans, et des services spéciaux pour les familles sont disponibles sur demande. Des lits bébé et des équipements pour enfants peuvent être préparés selon la demande."
+},
+{
+  "id": "politique_003",
+  "categorie": "politique",
+  "nom": "Politique non-fumeur",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Le Royal Mansour Marrakech est une propriété non-fumeur dans les riads et la plupart des espaces intérieurs. Des zones désignées peuvent être proposées pour fumer à l'extérieur selon la réglementation de l'hôtel."
+},
+{
+  "id": "politique_004",
+  "categorie": "politique",
+  "nom": "Annulation et modification",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/",
+  "contenu": "Les conditions d'annulation et de modification dépendent du tarif choisi. Certaines offres sont remboursables tandis que d'autres sont non remboursables ou soumises à des frais. Il est recommandé de vérifier les conditions au moment de la réservation."
+},
+{
+  "id": "excursions_001",
+  "categorie": "excursions",
+  "nom": "Excursions à Marrakech",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/visiter-marrakech/",
+  "contenu": "La conciergerie organise des excursions privées à Marrakech : visite de la place Jemaa El Fna, balade dans la médina, visite des jardins Majorelle et Secret, et expériences culturelles avec guide privé."
+},
+{
+  "id": "excursions_002",
+  "categorie": "excursions",
+  "nom": "Excursions autour de Marrakech",
+  "langue": "fr",
+  "source_url": "https://www.royalmansour.com/marrakech/visiter-marrakech/",
+  "contenu": "Des excursions vers les montagnes de l'Atlas, les villages berbères, la vallée de l'Ourika ou un vol en montgolfière peuvent être organisées. Les réservations se font via la conciergerie."
 }
 ]

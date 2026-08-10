@@ -1,8 +1,9 @@
 from tester_recherche import rechercher_documents
 from generation import generer_reponse
+from predefined_utils import find_predefined_answer
 
-# Seuil calibré à partir des tests
-SEUIL_DISTANCE = 28
+# Seuil minimal de similarité pour considérer une réponse pertinente.
+SEUIL_SIMILARITE = 0.25
 
 MESSAGE_FALLBACK = (
     "Je n'ai pas cette information à disposition. "
@@ -13,14 +14,25 @@ MESSAGE_FALLBACK = (
 
 def traiter_question(question):
 
-    documents, distances = rechercher_documents(question)
+    reponse_predefinie = find_predefined_answer(question)
+    if reponse_predefinie:
+        return reponse_predefinie
 
-    meilleure_distance = distances[0]
-    print(f"(debug) meilleure distance : {meilleure_distance:.4f}")
+    documents, scores = rechercher_documents(question)
 
-    if meilleure_distance > SEUIL_DISTANCE:
+    meilleure_similarite = scores[0]
+    print(f"(debug) meilleure similarité : {meilleure_similarite:.4f}")
+
+    if meilleure_similarite < SEUIL_SIMILARITE:
         return MESSAGE_FALLBACK
 
     reponse = generer_reponse(question, documents)
 
     return reponse
+
+
+if __name__ == "__main__":
+    question = input("Posez votre question : ")
+    reponse = traiter_question(question)
+    print("\nRéponse :\n")
+    print(reponse)
